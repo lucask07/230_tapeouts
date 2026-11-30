@@ -72,7 +72,7 @@ Choose `--breakout-target classic` for the TT04 breakout or `--breakout-target f
 After building, upload using the board's serial port.
 
 ```bash
-tt-fpga configure --port /dev/ttyACM0 --upload
+tt-fpga configure --port /dev/ttyACM0 --upload --set-default
 ```
 
 The project name comes from `info.yaml`. If specifying a name explicitly, match the built bitstream's name, such as `tt_um_top_module`. A clock and startup default can also be set deliberately for the project. This example uses the 2 MHz clock from the supplied history.
